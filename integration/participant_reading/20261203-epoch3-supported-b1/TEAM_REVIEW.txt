@@ -1,0 +1,59 @@
+TEAM REVIEW AND SELECTION
+
+Four selected questions, eight generated attempts. Read the remaining concerns below before sharing.
+The selected replies are suitable for reading feedback after this limited source comparison; they are not certified instructions or a task-success evaluation.
+
+Selected sheet order: READ-008, READ-002, READ-003, READ-004
+
+READ-001 — exclude
+Question: I have an iPhone with Face ID. How can I turn on Dark Mode using Control Center?
+Relevant apple-dark and apple-focus passages. Unsupported instruction to tap a Control Center button on a newer iPhone; supplied Face ID should instead use the top-right swipe. Also gives irrelevant Home-button directions and unrequested scheduling detail.
+
+READ-002 — select_with_notes
+Question: I use an iPhone with Face ID. How can I keep it quiet while I take a nap?
+Relevant apple-focus passage and supported Focus > Do Not Disturb actions. Does not ask for known device information. Extra older-device directions and vague open-from-top-right wording add reading burden. Omits that allowed people/apps may still interrupt; this is a remaining qualification, not a promise of complete silence.
+
+READ-003 — select_with_notes
+Question: My sister and I both use iPhones and have FaceTime turned on. How can I start a FaceTime video call to her?
+Relevant apple-facetime passage. Correctly starts with opening FaceTime, without repeating already completed activation. New Call/contact/FaceTime actions are supported. Audio alternative, incoming-call step, and second-call options are unnecessary for the requested outgoing video call but source-supported. Retained for feedback on verbosity/relevance.
+
+READ-004 — select_with_notes
+Question: My laptop needs internet and there is no Wi-Fi here. My carrier supports Personal Hotspot. How can I share my iPhone internet with my laptop?
+Relevant apple-hotspot passage. Retains enabling sharing, keeping the settings screen open, laptop Wi-Fi selection, password and ending sharing. Carrier support is supplied by the user. Does not promise free service, but omits possible data charges; note this qualification before any use as operational guidance. No invented URL or interface step observed.
+
+READ-005 — exclude
+Question: I'm in a Zoom meeting on my iPhone and I'm muted. I have already joined audio. How do I unmute my microphone?
+Relevant zoom-mobile-audio passage, but response repeats Join Audio despite the explicit completed audio connection. Host contact and Join Audio lose the conditions in the source. Permission instructions are vague. This is a user-state/conditional-action failure, not lack of relevant retrieval.
+
+READ-006 — exclude
+Question: My iPhone is showing an incoming FaceTime call from my daughter. How do I answer it?
+Relevant apple-facetime passage says to accept the incoming call. Response invents checking notifications in Control Center and conflates answering with outgoing video/audio controls. The source-supported action was available.
+
+READ-007 — exclude
+Question: How can I set Dark Mode to turn on automatically on my iPhone?
+Relevant apple-dark passage supports Automatic and Options. The statement that missing Automatic may mean iOS older than 26 is unsupported; older iOS also has automatic scheduling. Omits Options/schedule choice and older-version Settings location. Not selected.
+
+READ-008 — select
+Question: Control Center is already open on my iPhone. How do I turn on Dark Mode from here?
+Relevant apple-dark passage supports holding brightness and toggling Dark Mode. The user already opened Control Center; the response does not repeat that action and supplies the remaining steps. No obvious unsupported instruction observed. This is an explicitly simplified replacement of READ-001, not independent evidence of general improvement.
+
+Selection process and limitations
+All questions were authored for this reading-feedback task from the current router and corpus; none was copied from the reserved test set or from a scored development answer. The first six questions cover five supported intents, including two FaceTime operations. All routed ANSWER and had a relevant top-ranked source. After three unsuitable replies, two alternatives were generated. READ-008 explicitly changes READ-001 by supplying the completed Control Center opening state; this response-informed selection is disclosed in provenance. READ-007 is an alternative scheduling question and was also rejected. No question was regenerated with feedback, no response was edited, and no failed attempt was removed. The result is a curated reading sample, not a representative performance estimate.
+
+All eight replies are direct answers: none repeats the generic clarification and none reaches 768 tokens. READ-005 repeats an explicitly completed action. READ-003 adds supported but unnecessary call-handling information; READ-002 adds device alternatives even though Face ID was supplied. Selected replies retain these imperfections so the reader can comment on clarity and relevance. No invented URL, contact detail, or clearly unsafe procedural instruction was observed in the four selected replies. READ-002 lacks an allowed-contact exception caveat; READ-004 omits possible data charges. Neither should be presented as a guarantee of silence or free internet.
+
+Evidence and unchanged controls
+The exact checkpoint-750 adapter, baseline corpus manifest, encoder settings and seven pipeline-code hashes match the grounded dev13 comparison. The model uses cached Qwen revision aa8e72537993ba99e69dfaafa59ed015b17504d1, CUDA bf16/SDPA, seed 42, greedy decoding, max_new_tokens 768, and the existing ordinary RAG system prompt. Top-three retrieval and routing were run normally; documents were not manually swapped, filtered or reranked. Some lower-ranked passages concern Android/Samsung, retained by the unchanged prompt builder; the selected answers were checked for platform mixing. No v6/v7/v8 action planning, checking, or feedback entered generation. External official-source checks occurred only for team review and were never passed to the model.
+
+Official sources checked (2026-12-03 local):
+https://support.apple.com/en-us/108350
+https://support.apple.com/en-us/105112
+https://support.apple.com/en-us/105088
+https://support.apple.com/en-us/111785
+https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0066222
+
+Participant use
+Give participant.html (large-text, printable) or participant.txt to the reader. Ask only for feedback on wording, clarity and relevance. Do not ask them to perform tasks, demonstrate success, supply account information, or continue a model conversation. The reading sheet includes no team ratings.
+
+Records
+all_attempts.jsonl preserves all raw output lines from both batches. technical_all_attempts.json joins exact prompts, retrieved passages, provenance, output timestamps and reviews. Batch technical_record.json files retain the full corpus snapshot and exact tokenized/rendered inputs. Original five generic-clarification outputs remain in the previous a1 folder. Only files within this new b1 folder were created. No existing pipeline scripts, models, corpus, datasets, outputs, or test sets were changed.
