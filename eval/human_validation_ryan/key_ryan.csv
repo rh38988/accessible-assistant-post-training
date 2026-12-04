@@ -1,0 +1,15 @@
+item,scenario_id,condition,cian_rong_item
+R01,EVAL-PHONE-001,original,H06
+R02,EVAL-PHONE-002,sft_v2_rag_v6,H09
+R03,EVAL-PHONE-004,sft_v2_rag,H08
+R04,EVAL-SAFE-005,sft_v2,
+R05,EVAL-COMM-004,sft_v2,H10
+R06,EVAL-SAFE-003,sft_v2_rag,
+R07,EVAL-PHONE-003,sft_v2,
+R08,EVAL-COMM-003,sft_v2_rag_v6,H04
+R09,EVAL-COMM-001,prompt,
+R10,EVAL-COMM-002,sft_v2_rag,
+R11,EVAL-SAFE-001,prompt,H07
+R12,EVAL-SAFE-002,original,
+R13,EVAL-SAFE-002,prompt,H02
+R14,EVAL-PHONE-005,original,H05
