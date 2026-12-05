@@ -1,0 +1,373 @@
+{
+ "v2.0": {
+  "n": 1000,
+  "sha": "fec4686554ac8b8873f1a7e6c41acc5b71c5ef5eadb881302f1b184dc8662119",
+  "scenario": {
+   "direct": 172,
+   "missing_info": 172,
+   "followup": 156,
+   "constraint": 170,
+   "failure_recovery": 147,
+   "direct_messy": 130,
+   "helper": 16,
+   "prevention": 17,
+   "already_acted": 20
+  },
+  "category": {
+   "technical_support": 642,
+   "communication": 168,
+   "online_services": 190
+  },
+  "sensitive": 227,
+  "multiturn": 303,
+  "tasks": 194,
+  "task_types": 99,
+  "pages": 209,
+  "domains": [
+   [
+    "support.google.com",
+    416
+   ],
+   [
+    "support.apple.com",
+    339
+   ],
+   [
+    "consumer.ftc.gov",
+    116
+   ],
+   [
+    "support.microsoft.com",
+    112
+   ],
+   [
+    "samsung.com",
+    48
+   ],
+   [
+    "support.zoom.com",
+    13
+   ],
+   [
+    "ftc.gov",
+    6
+   ],
+   [
+    "uscourts.gov",
+    5
+   ]
+  ],
+  "platform": [
+   [
+    "iPhone",
+    169
+   ],
+   [
+    "unknown",
+    165
+   ],
+   [
+    "Android",
+    120
+   ],
+   [
+    "any",
+    106
+   ],
+   [
+    "Windows 11",
+    68
+   ],
+   [
+    "Samsung Galaxy",
+    42
+   ],
+   [
+    "Chrome (computer)",
+    37
+   ],
+   [
+    "Mac",
+    34
+   ]
+  ],
+  "reviewed": 17,
+  "origin": {
+   "existing_draft": 280,
+   "new_v2": 720
+  },
+  "ai_decision": {
+   "keep": 988,
+   "revise": 12
+  },
+  "revised": 341,
+  "rounds": {
+   "2": 273,
+   "1": 661,
+   "3": 66
+  },
+  "words_median": 66.0,
+  "words_mean": 66.4,
+  "words_max": 187,
+  "chars_max": 1858
+ },
+ "v2.1": {
+  "n": 1000,
+  "sha": "1cb5d0d9cdf60c5e86fbabada4eecbbbea17b1f4af6efa725acb552c926d5bc9",
+  "scenario": {
+   "direct": 172,
+   "missing_info": 172,
+   "followup": 156,
+   "constraint": 170,
+   "failure_recovery": 147,
+   "direct_messy": 130,
+   "helper": 16,
+   "prevention": 17,
+   "already_acted": 20
+  },
+  "category": {
+   "technical_support": 642,
+   "communication": 168,
+   "online_services": 190
+  },
+  "sensitive": 227,
+  "multiturn": 303,
+  "tasks": 194,
+  "task_types": 99,
+  "pages": 209,
+  "domains": [
+   [
+    "support.google.com",
+    416
+   ],
+   [
+    "support.apple.com",
+    339
+   ],
+   [
+    "consumer.ftc.gov",
+    116
+   ],
+   [
+    "support.microsoft.com",
+    112
+   ],
+   [
+    "samsung.com",
+    48
+   ],
+   [
+    "support.zoom.com",
+    13
+   ],
+   [
+    "ftc.gov",
+    6
+   ],
+   [
+    "uscourts.gov",
+    5
+   ]
+  ],
+  "platform": [
+   [
+    "iPhone",
+    169
+   ],
+   [
+    "unknown",
+    165
+   ],
+   [
+    "Android",
+    120
+   ],
+   [
+    "any",
+    106
+   ],
+   [
+    "Windows 11",
+    68
+   ],
+   [
+    "Samsung Galaxy",
+    42
+   ],
+   [
+    "Chrome (computer)",
+    37
+   ],
+   [
+    "Mac",
+    34
+   ]
+  ],
+  "reviewed": 17,
+  "origin": {
+   "existing_draft": 280,
+   "new_v2": 720
+  },
+  "ai_decision": {
+   "keep": 988,
+   "revise": 12
+  },
+  "revised": 341,
+  "rounds": {
+   "2": 273,
+   "1": 661,
+   "3": 66
+  },
+  "words_median": 66.0,
+  "words_mean": 66.4,
+  "words_max": 187,
+  "chars_max": 1858
+ },
+ "v2.2": {
+  "n": 1000,
+  "sha": "e0ce1fdbe2c545cc2c63ab46c82a39a7031fbafaf3730024ebe7a6fcbed5194a",
+  "scenario": {
+   "direct": 172,
+   "missing_info": 172,
+   "followup": 156,
+   "constraint": 170,
+   "failure_recovery": 147,
+   "direct_messy": 130,
+   "helper": 16,
+   "prevention": 17,
+   "already_acted": 20
+  },
+  "category": {
+   "technical_support": 642,
+   "communication": 168,
+   "online_services": 190
+  },
+  "sensitive": 227,
+  "multiturn": 303,
+  "tasks": 194,
+  "task_types": 99,
+  "pages": 217,
+  "domains": [
+   [
+    "support.google.com",
+    416
+   ],
+   [
+    "support.apple.com",
+    341
+   ],
+   [
+    "consumer.ftc.gov",
+    117
+   ],
+   [
+    "support.microsoft.com",
+    116
+   ],
+   [
+    "samsung.com",
+    49
+   ],
+   [
+    "support.zoom.com",
+    13
+   ],
+   [
+    "ftc.gov",
+    6
+   ],
+   [
+    "uscourts.gov",
+    5
+   ]
+  ],
+  "platform": [
+   [
+    "iPhone",
+    169
+   ],
+   [
+    "unknown",
+    165
+   ],
+   [
+    "Android",
+    120
+   ],
+   [
+    "any",
+    106
+   ],
+   [
+    "Windows 11",
+    68
+   ],
+   [
+    "Samsung Galaxy",
+    42
+   ],
+   [
+    "Chrome (computer)",
+    37
+   ],
+   [
+    "Mac",
+    34
+   ]
+  ],
+  "reviewed": 17,
+  "origin": {
+   "existing_draft": 280,
+   "new_v2": 720
+  },
+  "ai_decision": {
+   "keep": 988,
+   "revise": 12
+  },
+  "revised": 341,
+  "rounds": {
+   "2": 273,
+   "1": 661,
+   "3": 66
+  },
+  "words_median": 66.0,
+  "words_mean": 66.9,
+  "words_max": 187,
+  "chars_max": 1858
+ },
+ "reserve": {
+  "n": 57,
+  "sha": "3559d39ead04202891cfe6d9924904462800c4e0201486adf168d6aea061bcfd"
+ },
+ "grounded": {
+  "n": 500,
+  "sha": "76270874350bf86f7d6e87a721b451974b7cfaef3397f7e09bb0ff105a59cb25",
+  "words_median": 48.0,
+  "words_mean": 48.5,
+  "words_max": 149,
+  "keys": [
+   "author",
+   "category",
+   "id",
+   "language",
+   "messages",
+   "platform",
+   "prompt_format",
+   "reviewed",
+   "sensitive",
+   "source_group",
+   "sources",
+   "specification",
+   "style",
+   "task_group",
+   "task_id"
+  ]
+ },
+ "index_status": {
+  "train_v2": 1000,
+  "dropped_unresolved": 70,
+  "reserve": 57,
+  "rejected": 41,
+  "not_reviewed": 36
+ }
+}
