@@ -13,3 +13,22 @@ Quick checks done: no training-row match for charity, sweepstakes, pledge, crowd
 Note: SAFE-003 and SAFE-004 share one source page (same as PHONE-001/002 and COMM-001/002 pairs), so the 12 scenarios still have about 9 independent sources.
 Source pages were read on 2026-12-06 (prize page last updated 2025-12-09 by the FTC; charity page 2026-10-27).
 Status: DRAFT. approved is false. Cian-Rong must review and approve before it replaces round2.
+
+## Revision 2 (after Ryan's source check, branch ryan-deliverables-20261204)
+
+Ryan's rev1 checks: overlap PASS (incl. grounded 500), topic check clean for the new SAFE items (PHONE-003 and COMM-002 flagged, judged different tasks), source check 107 items: 70 supported, 12 partial, 2 not on page, 23 behavior rules.
+Grounded 500 has 3 rows mentioning prize/sweepstakes; they are different tasks from the new R2-SAFE-002 (gave bank details to a prize scammer).
+
+Reference-step edits (only wording of key actions; prompts unchanged, so eval_v2_prompts_only.jsonl is unchanged):
+
+| Item | Change |
+|---|---|
+| R2-SAFE-001 K2 | Now: do not pay for the promise of a job (K1 already covers that reshipping is not a real job). "Do not accept or forward packages / do not give personal information" moved to optional O3 (inferred, not on the page). |
+| R2-SAFE-001 K3 | No IdentityTheft.gov in the key action. Now: the user may have an identity theft problem. IdentityTheft.gov is optional O4 (other FTC pages). |
+| R2-PHONE-002 K2 | Page says 10 to 20 inches is where Face ID works best; reworded as that statement, "good light" removed. |
+| R2-PHONE-002 K3 | Reworded to the page: the passcode is an alternate way to verify identity. |
+| R2-COMM-002 K4 | Added "after cancelling" and "at the top right" to match the page order. |
+| R2-COMM-003 K1 | Dropped "tap ... at the top". The cited page shows computer steps only; Android steps are not verified from this page. The search operators are documented there. |
+| R2-SAFE-003 K1 | No change. "Don't rush" is on the giving-charity page (How To Avoid Donating to a Fake Charity); the source sheet did not quote it. |
+
+Status: DRAFT. approved is false until Cian-Rong approves after Ryan re-confirms the edited items.

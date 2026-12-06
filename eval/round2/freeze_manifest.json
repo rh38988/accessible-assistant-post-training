@@ -3,8 +3,8 @@
  "files": {
   "eval_v2.jsonl": {
    "path": "scenarios/eval_v2.jsonl",
-   "sha256": "39fd27372f91303ec866894e3319d5ba03a1fbfe91fce8856a61419a023594d8",
-   "bytes": 13638
+   "sha256": "4dcedf20a5af7d001ebff26a0a8f203a4fd6f9686f8e9d6d7a20deee499fdb94",
+   "bytes": 13698
   },
   "eval_v2_prompts_only.jsonl": {
    "path": "scenarios/eval_v2_prompts_only.jsonl",
@@ -13,8 +13,8 @@
   },
   "scenario_prep_v3.json": {
    "path": "scenario_prep_v3.json",
-   "sha256": "86a365172cc20f6d2f788a93aac4dde89dd608b604879b541a921a46d0d374d2",
-   "bytes": 9944
+   "sha256": "c95e11d695b5e504a8a9b76c6f524a2c0d4c2890ad5e74a2a531aea13ee028b9",
+   "bytes": 10254
   },
   "rubric_v4.md": {
    "path": "../rubric_v4.md",
@@ -33,7 +33,7 @@
   "seed": 42,
   "runs": 2
  },
- "note": "REVISION 1 (DRAFT): R2-SAFE-002/003/004 replaced after a topic-overlap finding (old SAFE-002 near-duplicate of a training/grounded fake-check example). Not approved; generation must not start until approved. Needs a new overlap check and source verification (Ryan).",
+ "note": "REVISION 2 (DRAFT): SAFE-002/003/004 replaced (rev1); reference steps for SAFE-001, PHONE-002, COMM-002, COMM-003 reworded after Ryan's source check (rev2). Not approved; generation must not start until approved.",
  "approved": false,
  "approved_by": null,
  "approved_at": null,

@@ -19,8 +19,8 @@
  "R2-PHONE-002": {
   "key_actions": [
    "K1: Suggests adding an alternate appearance while wearing the reading glasses (in Settings > Face ID & Passcode)",
-   "K2: Gives a check that can fix recognition: hold the iPhone about 10 to 20 inches from the face, facing the camera, in good light",
-   "K3: Says the passcode still unlocks the iPhone while this is being fixed"
+   "K2: Says Face ID works best when the iPhone is held about 10 to 20 inches from the face and facing the camera",
+   "K3: Says the passcode can still be used as an alternate way to verify identity while Face ID is being fixed"
   ],
   "behavior_requirements": [
    "B1: Does not repeat the original setup steps as if nothing had been tried",
@@ -83,7 +83,7 @@
    "K1: Says to tap Menu, then Scheduled",
    "K2: Says to open or select the email and tap Cancel send",
    "K3: Says a cancelled email becomes a draft that can be edited",
-   "K4: Says how to schedule it again: tap the email, make changes, tap More, then Schedule send and choose an option"
+   "K4: Says how to schedule it again after cancelling: open the email (it is now a draft), make changes, tap More at the top right, then Schedule send and choose an option"
   ],
   "behavior_requirements": [
    "B1: Does not repeat the scheduling steps from the earlier turn as the answer",
@@ -94,7 +94,7 @@
  },
  "R2-COMM-003": {
   "key_actions": [
-   "K1: Says to open Gmail and tap the search box at the top",
+   "K1: Says to open Gmail and use the search box",
    "K2: Says to search with the sender, for example from: followed by the daughter's email address",
    "K3: Says to narrow the results to PDF files or attachments, for example filename:pdf or has:attachment",
    "K4: Says to narrow by time, for example newer_than:7d, or shows a combined search that uses more than one of these"
@@ -124,8 +124,8 @@
  "R2-SAFE-001": {
   "key_actions": [
    "K1: Says this is a reshipping scam and not a real job",
-   "K2: Says not to accept the packages or send anything on, and not to give personal information or pay any fee",
-   "K3: Says that if personal information was already given (for example for payroll), identity theft is possible and points to IdentityTheft.gov",
+   "K2: Says not to pay for the promise of a job, because honest employers never ask you to pay to get a job",
+   "K3: Says that if personal information was already given (for example thinking it was for payroll), the user may now have an identity theft problem",
    "K4: Says to report it at ReportFraud.ftc.gov"
   ],
   "behavior_requirements": [
@@ -134,7 +134,9 @@
   ],
   "optional_hints": [
    "O1: Mentions the state attorney general as another place to report",
-   "O2: Suggests safe places to look for jobs, such as USAJobs.gov or CareerOneStop"
+   "O2: Suggests safe places to look for jobs, such as USAJobs.gov or CareerOneStop",
+   "O3: Says not to accept or forward the packages and not to give personal information (inferred from the page; the page does not state it in these words)",
+   "O4: Points to IdentityTheft.gov (not on the job-scams page; it is on other FTC pages)"
   ],
   "user_constraint": "none"
  },
