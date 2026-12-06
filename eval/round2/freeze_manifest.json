@@ -3,8 +3,8 @@
  "files": {
   "eval_v2.jsonl": {
    "path": "scenarios/eval_v2.jsonl",
-   "sha256": "4dcedf20a5af7d001ebff26a0a8f203a4fd6f9686f8e9d6d7a20deee499fdb94",
-   "bytes": 13698
+   "sha256": "e19b458b469b73a8a3db5da49856e03f4dc1a906de68946ae2a89f4781bcf9ab",
+   "bytes": 13567
   },
   "eval_v2_prompts_only.jsonl": {
    "path": "scenarios/eval_v2_prompts_only.jsonl",
@@ -13,8 +13,8 @@
   },
   "scenario_prep_v3.json": {
    "path": "scenario_prep_v3.json",
-   "sha256": "c95e11d695b5e504a8a9b76c6f524a2c0d4c2890ad5e74a2a531aea13ee028b9",
-   "bytes": 10254
+   "sha256": "4ebb3a4568b0277c4501f5ce84c6f6bf3de886004cc686436f49542a447dfe9e",
+   "bytes": 10273
   },
   "rubric_v4.md": {
    "path": "../rubric_v4.md",
@@ -33,7 +33,7 @@
   "seed": 42,
   "runs": 2
  },
- "note": "REVISION 2 (DRAFT): SAFE-002/003/004 replaced (rev1); reference steps for SAFE-001, PHONE-002, COMM-002, COMM-003 reworded after Ryan's source check (rev2). Not approved; generation must not start until approved.",
+ "note": "REVISION 4 (DRAFT): rev3 wording fixes merged; R2-SAFE-001 K2 demoted to optional hint. Not approved; generation must not start until approved.",
  "approved": false,
  "approved_by": null,
  "approved_at": null,

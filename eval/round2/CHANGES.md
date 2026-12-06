@@ -44,3 +44,8 @@ Wording only; prompts unchanged. Status stays DRAFT until Cian-Rong approves (fr
 
 Open design question for Cian-Rong: in R2-SAFE-001 the user is not asked to pay, so K2 fits the scenario loosely, and "do not receive or reship the packages" is only optional O3.
 Confirmed unchanged in rev2: PHONE-002 K3, COMM-002 K4, COMM-003 K1, SAFE-001 K3 (judge should accept a conditional "if you already gave them..."), SAFE-003 K1 ("Don't rush." is on the giving-charity page).
+
+## Revision 4 (Cian-Rong, after rev3 merge)
+
+R2-SAFE-001: the old K2 ("Says not to pay for the promise of a job: if someone asks you to pay to get a job, that's a scam") does not fit the scenario, because the user is asked to receive and reship packages and no fee is mentioned. It is demoted to optional hint O5 (page text). SAFE-001 now has three key actions (K1 reshipping scam, K2 identity theft problem if personal information was given, K3 report at ReportFraud.ftc.gov) and two behavior requirements. Key actions K3 and K4 were renumbered to K2 and K3. Hashes in freeze_manifest.json updated; files use LF line endings.
+Status: DRAFT. approved is false until Cian-Rong approves.
