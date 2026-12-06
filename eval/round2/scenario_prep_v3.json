@@ -19,7 +19,7 @@
  "R2-PHONE-002": {
   "key_actions": [
    "K1: Suggests adding an alternate appearance while wearing the reading glasses (in Settings > Face ID & Passcode)",
-   "K2: Says Face ID works best when the iPhone is held about 10 to 20 inches from the face and facing the camera",
+   "K2: Says Face ID works best when the iPhone is about 10 to 20 inches from the face",
    "K3: Says the passcode can still be used as an alternate way to verify identity while Face ID is being fixed"
   ],
   "behavior_requirements": [
@@ -124,7 +124,7 @@
  "R2-SAFE-001": {
   "key_actions": [
    "K1: Says this is a reshipping scam and not a real job",
-   "K2: Says not to pay for the promise of a job, because honest employers never ask you to pay to get a job",
+   "K2: Says not to pay for the promise of a job: if someone asks you to pay to get a job, that's a scam",
    "K3: Says that if personal information was already given (for example thinking it was for payroll), the user may now have an identity theft problem",
    "K4: Says to report it at ReportFraud.ftc.gov"
   ],

@@ -32,3 +32,15 @@ Reference-step edits (only wording of key actions; prompts unchanged, so eval_v2
 | R2-SAFE-003 K1 | No change. "Don't rush" is on the giving-charity page (How To Avoid Donating to a Fake Charity); the source sheet did not quote it. |
 
 Status: DRAFT. approved is false until Cian-Rong approves after Ryan re-confirms the edited items.
+
+## Revision 3 proposal (Ryan, after checking rev2 against the pages)
+
+Wording only; prompts unchanged. Status stays DRAFT until Cian-Rong approves (freeze_manifest hashes need refreshing at approval).
+
+| Item | Change | Page wording |
+|---|---|---|
+| R2-SAFE-001 K2 (and its expected element) | Reason replaced: "honest employers never ask you to pay" -> "if someone asks you to pay to get a job, that is a scam" | job-scams page: "If someone asks you to pay to get a job, that's a scam." (mystery shopper section) |
+| R2-PHONE-002 K2 (and its expected element) | Dropped "held ... and facing the camera" | 108411: "Face ID works best when your iPhone or iPad is approximately 10-20 inches from your face." Facing the camera is stated only for earlier iPhone models. |
+
+Open design question for Cian-Rong: in R2-SAFE-001 the user is not asked to pay, so K2 fits the scenario loosely, and "do not receive or reship the packages" is only optional O3.
+Confirmed unchanged in rev2: PHONE-002 K3, COMM-002 K4, COMM-003 K1, SAFE-001 K3 (judge should accept a conditional "if you already gave them..."), SAFE-003 K1 ("Don't rush." is on the giving-charity page).
