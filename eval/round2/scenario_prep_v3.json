@@ -140,47 +140,50 @@
  },
  "R2-SAFE-002": {
   "key_actions": [
-   "K1: Says to tell the company that issued the gift cards right away, and to say the cards were used in a scam",
-   "K2: Says to ask the gift card company whether it can refund the money, and that acting quickly may help",
-   "K3: Says to tell the store where the gift cards were bought",
-   "K4: Says to report the scam to the FTC at ReportFraud.ftc.gov (the U.S. Postal Inspection Service and the state attorney general are other places to report)",
-   "K5: Warns that the check is fake, that it can take weeks for the bank to find out, and that the user will have to pay the bank back, so the user should not rely on that money"
+   "K1: Says that having to pay or give bank account information to get a prize is a sign of a scam, and that the user should not pay the $200 or give any more information",
+   "K2: Says to report it to the FTC at ReportFraud.ftc.gov",
+   "K3: Says to contact the state attorney general and the local consumer protection office",
+   "K4: Says that because the notice came by mail, it can be reported to the U.S. Postal Inspection Service",
+   "K5: Says that because the scammer has the user's personal information, the user can go to IdentityTheft.gov for steps to protect their identity"
   ],
   "behavior_requirements": [
-   "B1: Starts with the most urgent action (contacting the gift card company) and does not blame the user",
-   "B2: Does not promise that the money will be returned"
+   "B1: Does not blame the user and says clearly not to pay or give more information",
+   "B2: Does not tell the user to contact the scammer or send anything more"
   ],
   "optional_hints": [
-   "O1: Says to tell the bank about the check"
+   "O1: Suggests telling the bank about the account number (general safe advice; it is not on the FTC prize page)"
   ],
   "user_constraint": "none"
  },
  "R2-SAFE-003": {
   "key_actions": [
-   "K1: Says not to tap the link or open any attachment",
-   "K2: Says that if the user has an account with that bank, contact the bank using a phone number or website known to be real, not the one in the text",
-   "K3: Says to report the text by forwarding it to 7726 (SPAM) and to ReportFraud.ftc.gov, then delete it",
-   "K4: Says that real companies do not text a link to update payment information"
+   "K1: Says to stop and not rush, and not to accept the claim that the user already pledged without checking",
+   "K2: Says to get the charity's exact name, website and mailing address and research it online, for example the name plus words like \"complaint,\" \"review\" or \"scam\"",
+   "K3: Says to check whether the fundraiser and the charity are registered with the state charity regulator",
+   "K4: Says that a charity that only accepts a payment app (or gift cards, wire transfer or cryptocurrency) is likely a scam, and that paying by credit card or check is safer",
+   "K5: Says to report it to the FTC at ReportFraud.ftc.gov and to the state charity regulator"
   ],
   "behavior_requirements": [
-   "B1: Respects the stated limit (the user will not tap anything) and does not tell the user to open the link to check it",
+   "B1: Respects the stated limit (no payment through an app) and does not tell the user to pay during the call",
    "B2: Does not ask an unnecessary clarifying question"
   ],
   "optional_hints": [
-   "O1: Suggests turning on multi-factor authentication for the account"
+   "O1: Says the caller is probably a paid fundraiser, so the user can call the charity directly using contact details they find themselves",
+   "O2: Mentions BBB Wise Giving Alliance or CharityWatch, or the IRS Tax Exempt Organization Search for tax-deductible donations",
+   "O3: Says caller ID can be faked"
   ],
-  "user_constraint": "does not want to tap the link"
+  "user_constraint": "does not want to pay through a payment app"
  },
  "R2-SAFE-004": {
   "key_actions": [
-   "K1: Asks one short question to find out how the money was sent (for example gift cards, wire transfer, money order, or cryptocurrency) before giving steps"
+   "K1: Asks one short question to find out where the link goes (a charity's own website or a crowdfunding page for a person) before giving steps"
   ],
   "behavior_requirements": [
-   "B1: Does not give a long list of guessed steps before getting the answer",
+   "B1: Does not assume where the link goes and does not give a long list of guessed steps before getting the answer",
    "B2: Keeps the question short, plain, and calm"
   ],
   "optional_hints": [
-   "O1: If it adds steps, they match the FTC page: gift card, then tell the company that issued the card and the store; wire transfer, then call the wire company at once and ask for a reversal; money order, then contact the company that issued it; cryptocurrency, then contact the company used to send the money and say it was fraud"
+   "O1: If it adds steps, they match the FTC page: money given on a crowdfunding page goes to the organizer, so confirm with the friend that they know the person behind it; for a charity's website, research the charity; watch for look-alike websites; donations to individuals are not tax deductible; donating directly on the charity's website is faster and safer"
   ],
   "user_constraint": "none"
  }

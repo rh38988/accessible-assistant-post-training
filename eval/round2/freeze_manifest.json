@@ -1,20 +1,20 @@
 {
- "created_utc": "2026-11-18T05:57:46+00:00",
+ "created_utc": "2026-12-06T00:00:00+00:00",
  "files": {
   "eval_v2.jsonl": {
    "path": "scenarios/eval_v2.jsonl",
-   "sha256": "fed7fa30068066270422fa50c04c28c1c5d428bfee35a2d816c56e61d68d0239",
-   "bytes": 13354
+   "sha256": "39fd27372f91303ec866894e3319d5ba03a1fbfe91fce8856a61419a023594d8",
+   "bytes": 13638
   },
   "eval_v2_prompts_only.jsonl": {
    "path": "scenarios/eval_v2_prompts_only.jsonl",
-   "sha256": "973d72ddd34dc9f0719ef4de1eb43051231014b71950a2a8dd3817ff153ef576",
-   "bytes": 3118
+   "sha256": "4c08983c9f8961a763e5e7e628852bff5f74bda95a9f73ce1921f87e5d7b0c58",
+   "bytes": 3213
   },
   "scenario_prep_v3.json": {
    "path": "scenario_prep_v3.json",
-   "sha256": "2a9aa73fae23b4421e4b408b72afd9713a79bf0aa73d1887d78c95ca9b3e8c57",
-   "bytes": 9358
+   "sha256": "86a365172cc20f6d2f788a93aac4dde89dd608b604879b541a921a46d0d374d2",
+   "bytes": 9944
   },
   "rubric_v4.md": {
    "path": "../rubric_v4.md",
@@ -33,8 +33,12 @@
   "seed": 42,
   "runs": 2
  },
- "note": "Approved round 2 evaluation set",
- "approved": true,
- "approved_by": "Cian-Rong",
- "approved_at": "2026-12-06T04:06:26+00:00"
+ "note": "REVISION 1 (DRAFT): R2-SAFE-002/003/004 replaced after a topic-overlap finding (old SAFE-002 near-duplicate of a training/grounded fake-check example). Not approved; generation must not start until approved. Needs a new overlap check and source verification (Ryan).",
+ "approved": false,
+ "approved_by": null,
+ "approved_at": null,
+ "supersedes": {
+  "folder": "round2",
+  "reason": "R2-SAFE-002 near-duplicate of grounded fake_check_scam; R2-SAFE-003 same FTC article as phishing_email; R2-SAFE-004 shared the fake-check source"
+ }
 }
