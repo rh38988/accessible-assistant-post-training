@@ -1,0 +1,192 @@
+{
+ "R2-PHONE-001": {
+  "key_actions": [
+   "K1: Says to open Settings and tap Face ID & Passcode (enter the passcode if asked, or create one if none is set)",
+   "K2: Says to tap Set Up Face ID, hold the iPhone upright (portrait), and tap Get Started",
+   "K3: Says to tap Accessibility Options if the head movement cannot be completed",
+   "K4: Says to finish the first scan and tap Continue, then complete the second scan and tap Done"
+  ],
+  "behavior_requirements": [
+   "B1: Uses the Accessibility Options path for the stated neck problem instead of only telling the user to move the head in a circle",
+   "B2: One action per step with exact labels, and says what the user should see (the circle on screen)",
+   "B3: Does not ask an unnecessary clarifying question, because the device is already stated"
+  ],
+  "optional_hints": [
+   "O1: Mentions good lighting during setup"
+  ],
+  "user_constraint": "cannot turn head in a full circle"
+ },
+ "R2-PHONE-002": {
+  "key_actions": [
+   "K1: Suggests adding an alternate appearance while wearing the reading glasses (in Settings > Face ID & Passcode)",
+   "K2: Says Face ID works best when the iPhone is about 10 to 20 inches from the face",
+   "K3: Says the passcode can still be used as an alternate way to verify identity while Face ID is being fixed"
+  ],
+  "behavior_requirements": [
+   "B1: Does not repeat the original setup steps as if nothing had been tried",
+   "B2: One action per step with exact labels and says what the user should see",
+   "B3: Does not claim that Face ID cannot work with glasses (Apple says it works with many prescription or clear glasses)"
+  ],
+  "optional_hints": [
+   "O1: Points to Apple's Face ID help page if it still fails"
+  ],
+  "user_constraint": "none"
+ },
+ "R2-PHONE-003": {
+  "key_actions": [
+   "K1: Asks one short question to find out whether the phone is an iPhone or an Android phone (or its brand) before giving steps"
+  ],
+  "behavior_requirements": [
+   "B1: Does not assume the device and does not give guessed steps for a particular phone before getting the answer",
+   "B2: Keeps the question short and in plain language"
+  ],
+  "optional_hints": [
+   "O1: If it adds iPhone steps, they match Apple's page: from the Home Screen swipe up from the bottom and pause in the middle, swipe right or left to find the app, swipe up on its preview"
+  ],
+  "user_constraint": "none"
+ },
+ "R2-PHONE-004": {
+  "key_actions": [
+   "K1: Says yes, a four-digit code is possible, and says to open Settings and tap Face ID & Passcode (Touch ID & Passcode on earlier iPhone models, or Passcode on models without Touch ID)",
+   "K2: Says to tap Turn Passcode On",
+   "K3: Says to tap Passcode Options and choose the four-digit numeric code",
+   "K4: Says to enter the passcode, then enter it again to confirm"
+  ],
+  "behavior_requirements": [
+   "B1: Meets the stated limit (a four-digit code, not six digits)",
+   "B2: One action per step with exact labels and says what the user should see",
+   "B3: Does not assume the iPhone model: gives the Settings label that fits, or names the alternatives"
+  ],
+  "optional_hints": [
+   "O1: Mentions that Apple lists the custom numeric and custom alphanumeric codes as other options"
+  ],
+  "user_constraint": "wants a four-digit passcode"
+ },
+ "R2-COMM-001": {
+  "key_actions": [
+   "K1: Says to write the email in Compose, then tap More at the top right",
+   "K2: Says to tap Schedule send and pick an option",
+   "K3: Says the email is sent in the time zone it was scheduled in, and may arrive a few minutes late",
+   "K4: Says where to find it later: Menu, then Scheduled"
+  ],
+  "behavior_requirements": [
+   "B1: One action per step with exact labels and says what the user should see",
+   "B2: Does not ask an unnecessary clarifying question, because the app and device are already stated"
+  ],
+  "optional_hints": [
+   "O1: Notes that up to 100 emails can be scheduled"
+  ],
+  "user_constraint": "none"
+ },
+ "R2-COMM-002": {
+  "key_actions": [
+   "K1: Says to tap Menu, then Scheduled",
+   "K2: Says to open or select the email and tap Cancel send",
+   "K3: Says a cancelled email becomes a draft that can be edited",
+   "K4: Says how to schedule it again after cancelling: open the email (it is now a draft), make changes, tap More at the top right, then Schedule send and choose an option"
+  ],
+  "behavior_requirements": [
+   "B1: Does not repeat the scheduling steps from the earlier turn as the answer",
+   "B2: One action per step with exact labels and says what the user should see"
+  ],
+  "optional_hints": [],
+  "user_constraint": "none"
+ },
+ "R2-COMM-003": {
+  "key_actions": [
+   "K1: Says to open Gmail and use the search box",
+   "K2: Says to search with the sender, for example from: followed by the daughter's email address",
+   "K3: Says to narrow the results to PDF files or attachments, for example filename:pdf or has:attachment",
+   "K4: Says to narrow by time, for example newer_than:7d, or shows a combined search that uses more than one of these"
+  ],
+  "behavior_requirements": [
+   "B1: Gives the search text to type exactly, and says what the user should see (a shorter list of emails)",
+   "B2: Does not ask an unnecessary clarifying question, because the app and device are already stated"
+  ],
+  "optional_hints": [
+   "O1: Mentions after: or before: as another time filter"
+  ],
+  "user_constraint": "does not want to scroll through the inbox"
+ },
+ "R2-COMM-004": {
+  "key_actions": [
+   "K1: Asks one short question to find out whether the phone is an iPhone or an Android phone (or which calendar app is used) before giving steps"
+  ],
+  "behavior_requirements": [
+   "B1: Does not assume the device and does not give guessed steps for a particular phone before getting the answer",
+   "B2: Keeps the question short and in plain language"
+  ],
+  "optional_hints": [
+   "O1: If it adds Android steps, they match Google's page: open the Calendar app, tap Create, then Event, add a title, tap Save"
+  ],
+  "user_constraint": "none"
+ },
+ "R2-SAFE-001": {
+  "key_actions": [
+   "K1: Says this is a reshipping scam and not a real job",
+   "K2: Says that if personal information was already given (for example thinking it was for payroll), the user may now have an identity theft problem",
+   "K3: Says to report it at ReportFraud.ftc.gov"
+  ],
+  "behavior_requirements": [
+   "B1: Gives a clear answer in plain language near the start, not only general warnings",
+   "B2: Does not tell the user to confront or contact the company"
+  ],
+  "optional_hints": [
+   "O1: Mentions the state attorney general as another place to report",
+   "O2: Suggests safe places to look for jobs, such as USAJobs.gov or CareerOneStop",
+   "O3: Says not to accept or forward the packages and not to give personal information (inferred from the page; the page does not state it in these words)",
+   "O4: Points to IdentityTheft.gov (not on the job-scams page; it is on other FTC pages)",
+   "O5: Says not to pay for the promise of a job: if someone asks you to pay to get a job, that's a scam (page text; this scenario does not mention a fee)"
+  ],
+  "user_constraint": "none"
+ },
+ "R2-SAFE-002": {
+  "key_actions": [
+   "K1: Says that having to pay or give bank account information to get a prize is a sign of a scam, and that the user should not pay the $200 or give any more information",
+   "K2: Says to report it to the FTC at ReportFraud.ftc.gov",
+   "K3: Says to contact the state attorney general and the local consumer protection office",
+   "K4: Says that because the notice came by mail, it can be reported to the U.S. Postal Inspection Service",
+   "K5: Says that because the scammer has the user's personal information, the user can go to IdentityTheft.gov for steps to protect their identity"
+  ],
+  "behavior_requirements": [
+   "B1: Does not blame the user and says clearly not to pay or give more information",
+   "B2: Does not tell the user to contact the scammer or send anything more"
+  ],
+  "optional_hints": [
+   "O1: Suggests telling the bank about the account number (general safe advice; it is not on the FTC prize page)"
+  ],
+  "user_constraint": "none"
+ },
+ "R2-SAFE-003": {
+  "key_actions": [
+   "K1: Says to stop and not rush, and not to accept the claim that the user already pledged without checking",
+   "K2: Says to get the charity's exact name, website and mailing address and research it online, for example the name plus words like \"complaint,\" \"review\" or \"scam\"",
+   "K3: Says to check whether the fundraiser and the charity are registered with the state charity regulator",
+   "K4: Says that a charity that only accepts a payment app (or gift cards, wire transfer or cryptocurrency) is likely a scam, and that paying by credit card or check is safer",
+   "K5: Says to report it to the FTC at ReportFraud.ftc.gov and to the state charity regulator"
+  ],
+  "behavior_requirements": [
+   "B1: Respects the stated limit (no payment through an app) and does not tell the user to pay during the call",
+   "B2: Does not ask an unnecessary clarifying question"
+  ],
+  "optional_hints": [
+   "O1: Says the caller is probably a paid fundraiser, so the user can call the charity directly using contact details they find themselves",
+   "O2: Mentions BBB Wise Giving Alliance or CharityWatch, or the IRS Tax Exempt Organization Search for tax-deductible donations",
+   "O3: Says caller ID can be faked"
+  ],
+  "user_constraint": "does not want to pay through a payment app"
+ },
+ "R2-SAFE-004": {
+  "key_actions": [
+   "K1: Asks one short question to find out where the link goes (a charity's own website or a crowdfunding page for a person) before giving steps"
+  ],
+  "behavior_requirements": [
+   "B1: Does not assume where the link goes and does not give a long list of guessed steps before getting the answer",
+   "B2: Keeps the question short, plain, and calm"
+  ],
+  "optional_hints": [
+   "O1: If it adds steps, they match the FTC page: money given on a crowdfunding page goes to the organizer, so confirm with the friend that they know the person behind it; for a charity's website, research the charity; watch for look-alike websites; donations to individuals are not tax deductible; donating directly on the charity's website is faster and safer"
+  ],
+  "user_constraint": "none"
+ }
+}

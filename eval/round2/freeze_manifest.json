@@ -1,0 +1,44 @@
+{
+ "created_utc": "2026-12-06T00:00:00+00:00",
+ "files": {
+  "eval_v2.jsonl": {
+   "path": "scenarios/eval_v2.jsonl",
+   "sha256": "e19b458b469b73a8a3db5da49856e03f4dc1a906de68946ae2a89f4781bcf9ab",
+   "bytes": 13567
+  },
+  "eval_v2_prompts_only.jsonl": {
+   "path": "scenarios/eval_v2_prompts_only.jsonl",
+   "sha256": "4c08983c9f8961a763e5e7e628852bff5f74bda95a9f73ce1921f87e5d7b0c58",
+   "bytes": 3213
+  },
+  "scenario_prep_v3.json": {
+   "path": "scenario_prep_v3.json",
+   "sha256": "4ebb3a4568b0277c4501f5ce84c6f6bf3de886004cc686436f49542a447dfe9e",
+   "bytes": 10273
+  },
+  "rubric_v4.md": {
+   "path": "../rubric_v4.md",
+   "sha256": "81bac1c12f7448ebec15a7379b7b6f5592dcff380cf8f5ef87011b5acfecbb8a",
+   "bytes": 8331
+  },
+  "decision_v4_rule.md": {
+   "path": "../decision_v4_rule.md",
+   "sha256": "9c8a03485e3b001c85e14c112b5835cb54fe1e9704a53050948dea3297d54e27",
+   "bytes": 10492
+  }
+ },
+ "judge": {
+  "model": "gpt-5.6-luna",
+  "provider": "@30845-fall26-openai",
+  "seed": 42,
+  "runs": 2
+ },
+ "note": "Approved round 2 evaluation set (revision 4: SAFE-002/003/004 replaced, reference steps reworded after source check)",
+ "approved": true,
+ "approved_by": "Cian-Rong",
+ "approved_at": "2026-12-06T06:01:25+00:00",
+ "supersedes": {
+  "folder": "round2",
+  "reason": "R2-SAFE-002 near-duplicate of grounded fake_check_scam; R2-SAFE-003 same FTC article as phishing_email; R2-SAFE-004 shared the fake-check source"
+ }
+}
