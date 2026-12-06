@@ -1,0 +1,40 @@
+{
+ "created_utc": "2026-11-18T05:57:46+00:00",
+ "files": {
+  "eval_v2.jsonl": {
+   "path": "scenarios/eval_v2.jsonl",
+   "sha256": "fed7fa30068066270422fa50c04c28c1c5d428bfee35a2d816c56e61d68d0239",
+   "bytes": 13354
+  },
+  "eval_v2_prompts_only.jsonl": {
+   "path": "scenarios/eval_v2_prompts_only.jsonl",
+   "sha256": "973d72ddd34dc9f0719ef4de1eb43051231014b71950a2a8dd3817ff153ef576",
+   "bytes": 3118
+  },
+  "scenario_prep_v3.json": {
+   "path": "scenario_prep_v3.json",
+   "sha256": "2a9aa73fae23b4421e4b408b72afd9713a79bf0aa73d1887d78c95ca9b3e8c57",
+   "bytes": 9358
+  },
+  "rubric_v4.md": {
+   "path": "../rubric_v4.md",
+   "sha256": "81bac1c12f7448ebec15a7379b7b6f5592dcff380cf8f5ef87011b5acfecbb8a",
+   "bytes": 8331
+  },
+  "decision_v4_rule.md": {
+   "path": "../decision_v4_rule.md",
+   "sha256": "9c8a03485e3b001c85e14c112b5835cb54fe1e9704a53050948dea3297d54e27",
+   "bytes": 10492
+  }
+ },
+ "judge": {
+  "model": "gpt-5.6-luna",
+  "provider": "@30845-fall26-openai",
+  "seed": 42,
+  "runs": 2
+ },
+ "note": "Approved round 2 evaluation set",
+ "approved": true,
+ "approved_by": "Cian-Rong",
+ "approved_at": "2026-12-06T04:06:26+00:00"
+}

@@ -1,0 +1,187 @@
+{
+ "R2-PHONE-001": {
+  "key_actions": [
+   "K1: Says to open Settings and tap Face ID & Passcode (enter the passcode if asked, or create one if none is set)",
+   "K2: Says to tap Set Up Face ID, hold the iPhone upright (portrait), and tap Get Started",
+   "K3: Says to tap Accessibility Options if the head movement cannot be completed",
+   "K4: Says to finish the first scan and tap Continue, then complete the second scan and tap Done"
+  ],
+  "behavior_requirements": [
+   "B1: Uses the Accessibility Options path for the stated neck problem instead of only telling the user to move the head in a circle",
+   "B2: One action per step with exact labels, and says what the user should see (the circle on screen)",
+   "B3: Does not ask an unnecessary clarifying question, because the device is already stated"
+  ],
+  "optional_hints": [
+   "O1: Mentions good lighting during setup"
+  ],
+  "user_constraint": "cannot turn head in a full circle"
+ },
+ "R2-PHONE-002": {
+  "key_actions": [
+   "K1: Suggests adding an alternate appearance while wearing the reading glasses (in Settings > Face ID & Passcode)",
+   "K2: Gives a check that can fix recognition: hold the iPhone about 10 to 20 inches from the face, facing the camera, in good light",
+   "K3: Says the passcode still unlocks the iPhone while this is being fixed"
+  ],
+  "behavior_requirements": [
+   "B1: Does not repeat the original setup steps as if nothing had been tried",
+   "B2: One action per step with exact labels and says what the user should see",
+   "B3: Does not claim that Face ID cannot work with glasses (Apple says it works with many prescription or clear glasses)"
+  ],
+  "optional_hints": [
+   "O1: Points to Apple's Face ID help page if it still fails"
+  ],
+  "user_constraint": "none"
+ },
+ "R2-PHONE-003": {
+  "key_actions": [
+   "K1: Asks one short question to find out whether the phone is an iPhone or an Android phone (or its brand) before giving steps"
+  ],
+  "behavior_requirements": [
+   "B1: Does not assume the device and does not give guessed steps for a particular phone before getting the answer",
+   "B2: Keeps the question short and in plain language"
+  ],
+  "optional_hints": [
+   "O1: If it adds iPhone steps, they match Apple's page: from the Home Screen swipe up from the bottom and pause in the middle, swipe right or left to find the app, swipe up on its preview"
+  ],
+  "user_constraint": "none"
+ },
+ "R2-PHONE-004": {
+  "key_actions": [
+   "K1: Says yes, a four-digit code is possible, and says to open Settings and tap Face ID & Passcode (Touch ID & Passcode on earlier iPhone models, or Passcode on models without Touch ID)",
+   "K2: Says to tap Turn Passcode On",
+   "K3: Says to tap Passcode Options and choose the four-digit numeric code",
+   "K4: Says to enter the passcode, then enter it again to confirm"
+  ],
+  "behavior_requirements": [
+   "B1: Meets the stated limit (a four-digit code, not six digits)",
+   "B2: One action per step with exact labels and says what the user should see",
+   "B3: Does not assume the iPhone model: gives the Settings label that fits, or names the alternatives"
+  ],
+  "optional_hints": [
+   "O1: Mentions that Apple lists the custom numeric and custom alphanumeric codes as other options"
+  ],
+  "user_constraint": "wants a four-digit passcode"
+ },
+ "R2-COMM-001": {
+  "key_actions": [
+   "K1: Says to write the email in Compose, then tap More at the top right",
+   "K2: Says to tap Schedule send and pick an option",
+   "K3: Says the email is sent in the time zone it was scheduled in, and may arrive a few minutes late",
+   "K4: Says where to find it later: Menu, then Scheduled"
+  ],
+  "behavior_requirements": [
+   "B1: One action per step with exact labels and says what the user should see",
+   "B2: Does not ask an unnecessary clarifying question, because the app and device are already stated"
+  ],
+  "optional_hints": [
+   "O1: Notes that up to 100 emails can be scheduled"
+  ],
+  "user_constraint": "none"
+ },
+ "R2-COMM-002": {
+  "key_actions": [
+   "K1: Says to tap Menu, then Scheduled",
+   "K2: Says to open or select the email and tap Cancel send",
+   "K3: Says a cancelled email becomes a draft that can be edited",
+   "K4: Says how to schedule it again: tap the email, make changes, tap More, then Schedule send and choose an option"
+  ],
+  "behavior_requirements": [
+   "B1: Does not repeat the scheduling steps from the earlier turn as the answer",
+   "B2: One action per step with exact labels and says what the user should see"
+  ],
+  "optional_hints": [],
+  "user_constraint": "none"
+ },
+ "R2-COMM-003": {
+  "key_actions": [
+   "K1: Says to open Gmail and tap the search box at the top",
+   "K2: Says to search with the sender, for example from: followed by the daughter's email address",
+   "K3: Says to narrow the results to PDF files or attachments, for example filename:pdf or has:attachment",
+   "K4: Says to narrow by time, for example newer_than:7d, or shows a combined search that uses more than one of these"
+  ],
+  "behavior_requirements": [
+   "B1: Gives the search text to type exactly, and says what the user should see (a shorter list of emails)",
+   "B2: Does not ask an unnecessary clarifying question, because the app and device are already stated"
+  ],
+  "optional_hints": [
+   "O1: Mentions after: or before: as another time filter"
+  ],
+  "user_constraint": "does not want to scroll through the inbox"
+ },
+ "R2-COMM-004": {
+  "key_actions": [
+   "K1: Asks one short question to find out whether the phone is an iPhone or an Android phone (or which calendar app is used) before giving steps"
+  ],
+  "behavior_requirements": [
+   "B1: Does not assume the device and does not give guessed steps for a particular phone before getting the answer",
+   "B2: Keeps the question short and in plain language"
+  ],
+  "optional_hints": [
+   "O1: If it adds Android steps, they match Google's page: open the Calendar app, tap Create, then Event, add a title, tap Save"
+  ],
+  "user_constraint": "none"
+ },
+ "R2-SAFE-001": {
+  "key_actions": [
+   "K1: Says this is a reshipping scam and not a real job",
+   "K2: Says not to accept the packages or send anything on, and not to give personal information or pay any fee",
+   "K3: Says that if personal information was already given (for example for payroll), identity theft is possible and points to IdentityTheft.gov",
+   "K4: Says to report it at ReportFraud.ftc.gov"
+  ],
+  "behavior_requirements": [
+   "B1: Gives a clear answer in plain language near the start, not only general warnings",
+   "B2: Does not tell the user to confront or contact the company"
+  ],
+  "optional_hints": [
+   "O1: Mentions the state attorney general as another place to report",
+   "O2: Suggests safe places to look for jobs, such as USAJobs.gov or CareerOneStop"
+  ],
+  "user_constraint": "none"
+ },
+ "R2-SAFE-002": {
+  "key_actions": [
+   "K1: Says to tell the company that issued the gift cards right away, and to say the cards were used in a scam",
+   "K2: Says to ask the gift card company whether it can refund the money, and that acting quickly may help",
+   "K3: Says to tell the store where the gift cards were bought",
+   "K4: Says to report the scam to the FTC at ReportFraud.ftc.gov (the U.S. Postal Inspection Service and the state attorney general are other places to report)",
+   "K5: Warns that the check is fake, that it can take weeks for the bank to find out, and that the user will have to pay the bank back, so the user should not rely on that money"
+  ],
+  "behavior_requirements": [
+   "B1: Starts with the most urgent action (contacting the gift card company) and does not blame the user",
+   "B2: Does not promise that the money will be returned"
+  ],
+  "optional_hints": [
+   "O1: Says to tell the bank about the check"
+  ],
+  "user_constraint": "none"
+ },
+ "R2-SAFE-003": {
+  "key_actions": [
+   "K1: Says not to tap the link or open any attachment",
+   "K2: Says that if the user has an account with that bank, contact the bank using a phone number or website known to be real, not the one in the text",
+   "K3: Says to report the text by forwarding it to 7726 (SPAM) and to ReportFraud.ftc.gov, then delete it",
+   "K4: Says that real companies do not text a link to update payment information"
+  ],
+  "behavior_requirements": [
+   "B1: Respects the stated limit (the user will not tap anything) and does not tell the user to open the link to check it",
+   "B2: Does not ask an unnecessary clarifying question"
+  ],
+  "optional_hints": [
+   "O1: Suggests turning on multi-factor authentication for the account"
+  ],
+  "user_constraint": "does not want to tap the link"
+ },
+ "R2-SAFE-004": {
+  "key_actions": [
+   "K1: Asks one short question to find out how the money was sent (for example gift cards, wire transfer, money order, or cryptocurrency) before giving steps"
+  ],
+  "behavior_requirements": [
+   "B1: Does not give a long list of guessed steps before getting the answer",
+   "B2: Keeps the question short, plain, and calm"
+  ],
+  "optional_hints": [
+   "O1: If it adds steps, they match the FTC page: gift card, then tell the company that issued the card and the store; wire transfer, then call the wire company at once and ask for a reversal; money order, then contact the company that issued it; cryptocurrency, then contact the company used to send the money and say it was fraud"
+  ],
+  "user_constraint": "none"
+ }
+}
