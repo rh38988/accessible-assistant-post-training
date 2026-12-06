@@ -33,10 +33,10 @@
   "seed": 42,
   "runs": 2
  },
- "note": "REVISION 4 (DRAFT): rev3 wording fixes merged; R2-SAFE-001 K2 demoted to optional hint. Not approved; generation must not start until approved.",
- "approved": false,
- "approved_by": null,
- "approved_at": null,
+ "note": "Approved round 2 evaluation set (revision 4: SAFE-002/003/004 replaced, reference steps reworded after source check)",
+ "approved": true,
+ "approved_by": "Cian-Rong",
+ "approved_at": "2026-12-06T06:01:25+00:00",
  "supersedes": {
   "folder": "round2",
   "reason": "R2-SAFE-002 near-duplicate of grounded fake_check_scam; R2-SAFE-003 same FTC article as phishing_email; R2-SAFE-004 shared the fake-check source"

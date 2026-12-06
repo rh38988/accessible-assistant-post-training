@@ -49,3 +49,7 @@ Confirmed unchanged in rev2: PHONE-002 K3, COMM-002 K4, COMM-003 K1, SAFE-001 K3
 
 R2-SAFE-001: the old K2 ("Says not to pay for the promise of a job: if someone asks you to pay to get a job, that's a scam") does not fit the scenario, because the user is asked to receive and reship packages and no fee is mentioned. It is demoted to optional hint O5 (page text). SAFE-001 now has three key actions (K1 reshipping scam, K2 identity theft problem if personal information was given, K3 report at ReportFraud.ftc.gov) and two behavior requirements. Key actions K3 and K4 were renumbered to K2 and K3. Hashes in freeze_manifest.json updated; files use LF line endings.
 Status: DRAFT. approved is false until Cian-Rong approves.
+
+## Approval
+
+Approved by Cian-Rong at 2026-12-06T06:01:25+00:00. Overlap (incl. grounded 500), topic and source checks by Ryan on rev1/rev2; rev3 and rev4 changed only reference-step wording (prompts unchanged). Hashes are of LF-normalized file contents (as committed); a Windows checkout with autocrlf shows CRLF bytes. Generation may start.
