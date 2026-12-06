@@ -1,0 +1,25 @@
+same_page,scenario,set,task,sim1,sim2,sim3,top1,top2,top3
+,R2-PHONE-001,v2,Set up Face ID with limited head movement,0.120,0.118,0.118,emergency_info,screenshot,stolen_device_protection
+,R2-PHONE-001,grounded,Set up Face ID with limited head movement,0.205,0.186,0.159,screenshot,emergency_info,spam_call_filter
+,R2-PHONE-002,v2,Face ID does not work with reading glasses,0.136,0.130,0.090,force_restart,account_password_reset,emergency_info
+,R2-PHONE-002,grounded,Face ID does not work with reading glasses,0.176,0.163,0.148,screenshot,spam_call_filter,emergency_info
+,R2-PHONE-003,v2,Close an app that froze,0.163,0.082,0.081,force_restart,popups,internet_not_working
+,R2-PHONE-003,grounded,Close an app that froze,0.287,0.091,0.085,force_restart,scan_document,install_app
+,R2-PHONE-004,v2,Set a four-digit passcode,0.101,0.099,0.093,spam_call_filter,block_number,package_text_scam
+,R2-PHONE-004,grounded,Set a four-digit passcode,0.116,0.116,0.108,reminders,find_lost_phone,silence_unknown_callers
+,R2-COMM-001,v2,Schedule an email in Gmail on iPhone,0.190,0.190,0.184,mark_spam_email,email_attach,recover_deleted_email
+,R2-COMM-001,grounded,Schedule an email in Gmail on iPhone,0.238,0.236,0.230,email_labels,email_attach,recover_deleted_email
+,R2-COMM-002,v2,Cancel a scheduled Gmail email,0.190,0.180,0.177,unsubscribe_email,email_attach,mark_spam_email
+,R2-COMM-002,grounded,Cancel a scheduled Gmail email,0.276,0.266,0.231,unsubscribe_email,email_labels,print_email
+,R2-COMM-003,v2,Find a PDF by search in Gmail on Android,0.157,0.136,0.128,bookmark_site,find_downloads,print_email
+,R2-COMM-003,grounded,Find a PDF by search in Gmail on Android,0.162,0.146,0.145,email_attach,print_email,find_downloads
+,R2-COMM-004,v2,Put an appointment on the phone calendar,0.133,0.088,0.084,alarm,install_app,screenshot
+,R2-COMM-004,grounded,Put an appointment on the phone calendar,0.144,0.094,0.091,emergency_info,add_contact,home_screen_organize
+,R2-SAFE-001,v2,Check a work-from-home job offer to reship packages,0.160,0.149,0.110,rental_listing_scam,home_improvement_scam,package_text_scam
+,R2-SAFE-001,grounded,Check a work-from-home job offer to reship packages,0.204,0.152,0.112,email_not_working,home_improvement_scam,rental_listing_scam
+,R2-SAFE-002,v2,Gave a prize scammer bank account details,0.159,0.126,0.123,fake_check_scam,money_mule_scam,recovery_info
+,R2-SAFE-002,grounded,Gave a prize scammer bank account details,0.186,0.149,0.142,gift_card_scam,fake_check_scam,phishing_email
+,R2-SAFE-003,v2,Check a charity phone call asking for a donation,0.228,0.163,0.156,voicemail,online_payment_safety,government_impersonation
+,R2-SAFE-003,grounded,Check a charity phone call asking for a donation,0.194,0.169,0.167,mortgage_relief_scam,family_emergency_scam,phishing_email
+,R2-SAFE-004,v2,Donation link posted on social media,0.184,0.105,0.101,join_video_meeting,package_text_scam,report_spam_text
+,R2-SAFE-004,grounded,Donation link posted on social media,0.128,0.110,0.108,phishing_email,toll_text_scam,package_text_scam
