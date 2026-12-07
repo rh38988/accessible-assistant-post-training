@@ -6,21 +6,17 @@ LoRA supervised fine-tuning of **Qwen2.5-3B-Instruct** so that clear, step-by-st
 
 Does post-training beat strong prompting baselines at giving accessible tech guidance?
 
-**Primary metric:** % of responses rated *acceptable* (passes all four core criteria: clarity, actionability, completeness, factual correctness).
+**Final evaluation:** Dev13 (13 English scenarios), four 0–2/NA rubric dimensions, and per-scenario paired comparisons. Rubric v4 is used in the main table; frozen v2 results are retained in the appendix.
 
-**Decision rule:** post-training is justified only if a post-trained condition beats the strongest prompting baseline by **at least 10 percentage points** with a **paired McNemar test p < 0.05**.
+**Reporting rule:** a positive paired difference is called an improvement only when its 95% bootstrap interval excludes zero. All Dev13 comparisons are exploratory. The earlier binary acceptable-rate/McNemar plan is not the final report analysis.
 
 **Clarification is scored both ways:** guessing when the request is missing details, and asking when it isn't.
 
-## Conditions
+## Evaluation and reproducibility
 
-| Condition | What it is |
-|---|---|
-| `prompt` | Accessibility system prompt (baseline 1) |
-| `fewshot` | Prompt + demonstrations (baseline 2) |
-| `rag` | Prompt + retrieved support docs (baseline 3) |
-| `sft` | LoRA fine-tuned model, no system prompt |
-| `sft_rag` | Fine-tuned model + the same retrieved docs |
+See **[eval/README.md](eval/README.md)** for the scenario/reference files, exact rubric hashes, archived responses, judge settings, and commands that reproduce the reported means, paired comparisons, and human–judge agreement without new API calls. Some raw inputs must be restored from fixed delivery commits documented there.
+
+The reported Dev13 conditions are `original`, `prompt`, `sft_v2`, `sft_v2_rag`, and `sft_v2_rag_v6`. Round 2 has 24 generated Original/Strong prompt responses but no judge scores, so no Round 2 evaluation results are reported. The new-scenario SFT comparison remains future work because the adapters were inaccessible at submission time; no retraining was performed.
 
 ## Repository layout
 
@@ -72,7 +68,7 @@ python3 -m venv .venv && source .venv/bin/activate
 pip install torch && pip install -r requirements.txt
 ```
 
-The data validator, retriever, rating-sheet builder, and analysis script use only the Python standard library, so they run without installing anything.
+The original data validator, retriever, rating-sheet builder, and binary analysis script use the Python standard library. The final report statistical scripts also require NumPy; see [eval/README.md](eval/README.md).
 
 ## Workflow
 
@@ -82,7 +78,7 @@ The data validator, retriever, rating-sheet builder, and analysis script use onl
 4. **Train:** `sbatch slurm/train_sft.slurm`
 5. **Generate:** `sbatch slurm/generate.slurm` (all five conditions)
 6. **Rate:** `python eval/make_rating_sheet.py --scenarios ...`, two raters fill in copies
-7. **Analyze:** `python eval/analyze.py ...` (see `eval/README.md`)
+7. **Analyze the final report data:** follow the archived-score commands in [eval/README.md](eval/README.md). `eval/analyze.py` implements the earlier binary-rating workflow.
 
 ## Team conventions
 
