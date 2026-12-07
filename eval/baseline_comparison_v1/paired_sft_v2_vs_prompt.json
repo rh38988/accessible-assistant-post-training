@@ -1,0 +1,61 @@
+{
+ "baseline": "prompt",
+ "candidate": "sft_v2",
+ "results": {
+  "clarity": {
+   "n_pairs": 13,
+   "mean_diff": 0.42,
+   "ci_lo": -0.08,
+   "ci_hi": 0.92,
+   "better": 8,
+   "worse": 4,
+   "tie": 1,
+   "baseline_mean": 1.15,
+   "candidate_mean": 1.58
+  },
+  "actionability": {
+   "n_pairs": 13,
+   "mean_diff": 0.54,
+   "ci_lo": 0.08,
+   "ci_hi": 1.04,
+   "better": 7,
+   "worse": 3,
+   "tie": 3,
+   "baseline_mean": 0.73,
+   "candidate_mean": 1.27
+  },
+  "completeness": {
+   "n_pairs": 12,
+   "mean_diff": -0.04,
+   "ci_lo": -0.29,
+   "ci_hi": 0.21,
+   "better": 1,
+   "worse": 2,
+   "tie": 9,
+   "baseline_mean": 0.21,
+   "candidate_mean": 0.17
+  },
+  "correctness": {
+   "n_pairs": 9,
+   "mean_diff": -0.28,
+   "ci_lo": -0.89,
+   "ci_hi": 0.22,
+   "better": 1,
+   "worse": 2,
+   "tie": 6,
+   "baseline_mean": 0.5,
+   "candidate_mean": 0.22
+  },
+  "overall": {
+   "n_pairs": 13,
+   "mean_diff": 0.34,
+   "ci_lo": -0.01,
+   "ci_hi": 0.7,
+   "better": 7,
+   "worse": 5,
+   "tie": 1,
+   "baseline_mean": 0.61,
+   "candidate_mean": 0.94
+  }
+ }
+}
